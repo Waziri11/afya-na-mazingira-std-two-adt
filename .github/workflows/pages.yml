@@ -21,13 +21,22 @@ jobs:
       - name: Check out book
         uses: actions/checkout@v4
 
+      - name: Verify reader bundle
+        run: python3 scripts/verify_book.py
+
       - name: Configure Pages
         uses: actions/configure-pages@v5
 
       - name: Prepare lightweight site
         run: |
           mkdir _site
-          rsync -a --exclude='.git' --exclude='.github' --exclude='_site' --exclude='sign language videos' ./ _site/
+          rsync -a \
+            --exclude='.git' --exclude='.github' --exclude='.gitignore' \
+            --exclude='_site' --exclude='tmp' --exclude='temp' \
+            --exclude='__pycache__' --exclude='*.pyc' --exclude='*.map' \
+            --exclude='AGENTS.md' --exclude='scripts' \
+            --exclude='imsmanifest.xml' --exclude='content/video-import-metadata.json' \
+            --exclude='sign language videos' ./ _site/
 
       - name: Upload book
         uses: actions/upload-pages-artifact@v4

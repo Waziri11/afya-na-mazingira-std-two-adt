@@ -1,7 +1,14 @@
 [
   {
-    "section_id": "pg001_sec001",
+    "section_id": "pg000_sec001",
     "href": "index.html",
+    "title": "Jalada la mbele",
+    "chapter_id": "pg000_im001",
+    "level": 1
+  },
+  {
+    "section_id": "pg001_sec001",
+    "href": "pg001_sec001.html",
     "title": "Afya na Mazingira",
     "chapter_id": "pg001_n0003",
     "level": 1
@@ -243,5 +250,12 @@
     "title": "Zoezi la tatu",
     "chapter_id": "pg040_n0015",
     "level": 3
+  },
+  {
+    "section_id": "pg041_sec001",
+    "href": "pg041_sec001.html",
+    "title": "Jalada la nyuma",
+    "chapter_id": "pg041_im001",
+    "level": 1
   }
 ]

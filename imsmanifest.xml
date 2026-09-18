@@ -149,13 +149,29 @@
       <file href="content/i18n/sw/video/sl_pg039_sec003.mp4" />
       <file href="content/i18n/sw/video/sl_pg040_sec001.mp4" />
       <file href="content/i18n/sw/videos.json" />
-      <file href="content/navigation/nav.html" />
+
       <file href="content/pages.json" />
       <file href="content/toc.json" />
       <file href="pg002_sec001.html" />
       <file href="pg004_sec001.html" />
       <file href="pg005_sec001.html" />
-</resource>
+      <file href="pg001_sec001.html" />
+      <file href="pg041_sec001.html" />
+
+      <file href="images/pg041_im001.png" />
+      <file href="content/i18n/sw/audio/pg000_im001.mp3" />
+      <file href="content/i18n/sw/audio/pg041_im001.mp3" />
+      <file href="content/i18n/sw/video/sl_pg000_sec001.mp4" />
+      <file href="content/i18n/sw/video/sl_pg041_sec001.mp4" />
+      <file href="content/i18n/sw-TZ/audio/pg000_im001.mp3" />
+      <file href="content/i18n/sw-TZ/audio/pg041_im001.mp3" />
+      <file href="content/i18n/sw-TZ/video/sl_pg000_sec001.mp4" />
+      <file href="content/i18n/sw-TZ/video/sl_pg041_sec001.mp4" />
+      <file href="assets/reader-ui.css" />
+      <file href="assets/mobile-sheet-drag.css" />
+      <file href="assets/mobile-sheet-drag.js" />
+      <file href="assets/reader-layout.css" />
+    </resource>
   </resources>
 
 </manifest>

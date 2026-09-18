@@ -2,6 +2,21 @@
   "version": 1,
   "videos": {
     "video-1": {
+      "imported_at": "2026-09-18T08:20:42Z",
+      "filename": "sl_pg000_sec001.mp4",
+      "section_id": "pg000_sec001",
+      "languages": [
+        "sw",
+        "sw-TZ"
+      ],
+      "source_name": "FRONT.mp4",
+      "source_size": 657581,
+      "preset": "copy",
+      "audio_mode": "keep",
+      "trim_start": null,
+      "trim_end": null
+    },
+    "video-2": {
       "imported_at": "2026-08-25T08:11:10Z",
       "filename": "sl_pg001_sec001.mp4",
       "section_id": "pg001_sec001",
@@ -16,7 +31,7 @@
       "trim_start": null,
       "trim_end": null
     },
-    "video-2": {
+    "video-3": {
       "imported_at": "2026-08-25T08:11:10Z",
       "filename": "sl_pg002_sec001.mp4",
       "section_id": "pg002_sec001",
@@ -31,7 +46,7 @@
       "trim_start": null,
       "trim_end": null
     },
-    "video-3": {
+    "video-4": {
       "imported_at": "2026-08-25T08:11:10Z",
       "filename": "sl_pg003_sec001.mp4",
       "section_id": "pg003_sec001",
@@ -46,7 +61,7 @@
       "trim_start": null,
       "trim_end": null
     },
-    "video-4": {
+    "video-5": {
       "imported_at": "2026-08-25T08:11:10Z",
       "filename": "sl_pg004_sec001.mp4",
       "section_id": "pg004_sec001",
@@ -61,7 +76,7 @@
       "trim_start": null,
       "trim_end": null
     },
-    "video-5": {
+    "video-6": {
       "imported_at": "2026-08-25T08:11:10Z",
       "filename": "sl_pg005_sec001.mp4",
       "section_id": "pg005_sec001",
@@ -76,7 +91,7 @@
       "trim_start": null,
       "trim_end": null
     },
-    "video-6": {
+    "video-7": {
       "imported_at": "2026-08-25T08:11:10Z",
       "filename": "sl_pg006_sec001.mp4",
       "section_id": "pg006_sec001",
@@ -91,7 +106,7 @@
       "trim_start": null,
       "trim_end": null
     },
-    "video-7": {
+    "video-8": {
       "imported_at": "2026-08-25T08:11:10Z",
       "filename": "sl_pg007_sec001.mp4",
       "section_id": "pg007_sec001",
@@ -106,7 +121,7 @@
       "trim_start": null,
       "trim_end": null
     },
-    "video-8": {
+    "video-9": {
       "imported_at": "2026-08-25T08:11:10Z",
       "filename": "sl_pg007_sec002.mp4",
       "section_id": "pg007_sec002",
@@ -121,7 +136,7 @@
       "trim_start": null,
       "trim_end": null
     },
-    "video-9": {
+    "video-10": {
       "imported_at": "2026-08-25T08:11:10Z",
       "filename": "sl_pg008_sec001.mp4",
       "section_id": "pg008_sec001",
@@ -136,7 +151,7 @@
       "trim_start": null,
       "trim_end": null
     },
-    "video-10": {
+    "video-11": {
       "imported_at": "2026-08-25T08:11:10Z",
       "filename": "sl_pg008_sec002.mp4",
       "section_id": "pg008_sec002",
@@ -151,7 +166,7 @@
       "trim_start": null,
       "trim_end": null
     },
-    "video-11": {
+    "video-12": {
       "imported_at": "2026-08-25T08:11:10Z",
       "filename": "sl_pg009_sec001.mp4",
       "section_id": "pg009_sec001",
@@ -166,7 +181,7 @@
       "trim_start": null,
       "trim_end": null
     },
-    "video-12": {
+    "video-13": {
       "imported_at": "2026-08-25T08:11:10Z",
       "filename": "sl_pg009_sec002.mp4",
       "section_id": "pg009_sec002",
@@ -181,7 +196,7 @@
       "trim_start": null,
       "trim_end": null
     },
-    "video-13": {
+    "video-14": {
       "imported_at": "2026-08-25T08:11:10Z",
       "filename": "sl_pg010_sec001.mp4",
       "section_id": "pg010_sec001",
@@ -196,7 +211,7 @@
       "trim_start": null,
       "trim_end": null
     },
-    "video-14": {
+    "video-15": {
       "imported_at": "2026-08-25T08:11:10Z",
       "filename": "sl_pg010_sec002.mp4",
       "section_id": "pg010_sec002",
@@ -211,7 +226,7 @@
       "trim_start": null,
       "trim_end": null
     },
-    "video-15": {
+    "video-16": {
       "imported_at": "2026-08-25T08:11:10Z",
       "filename": "sl_pg011_sec001.mp4",
       "section_id": "pg011_sec001",
@@ -226,7 +241,7 @@
       "trim_start": null,
       "trim_end": null
     },
-    "video-16": {
+    "video-17": {
       "imported_at": "2026-08-25T08:11:10Z",
       "filename": "sl_pg012_sec001.mp4",
       "section_id": "pg012_sec001",
@@ -241,7 +256,7 @@
       "trim_start": null,
       "trim_end": null
     },
-    "video-17": {
+    "video-18": {
       "imported_at": "2026-08-25T08:11:10Z",
       "filename": "sl_pg012_sec002.mp4",
       "section_id": "pg012_sec002",
@@ -256,7 +271,7 @@
       "trim_start": null,
       "trim_end": null
     },
-    "video-18": {
+    "video-19": {
       "imported_at": "2026-08-25T08:11:10Z",
       "filename": "sl_pg013_sec001.mp4",
       "section_id": "pg013_sec001",
@@ -271,7 +286,7 @@
       "trim_start": null,
       "trim_end": null
     },
-    "video-19": {
+    "video-20": {
       "imported_at": "2026-08-25T08:11:10Z",
       "filename": "sl_pg014_sec001.mp4",
       "section_id": "pg014_sec001",
@@ -286,7 +301,7 @@
       "trim_start": null,
       "trim_end": null
     },
-    "video-20": {
+    "video-21": {
       "imported_at": "2026-08-25T08:11:10Z",
       "filename": "sl_pg014_sec002.mp4",
       "section_id": "pg014_sec002",
@@ -301,7 +316,7 @@
       "trim_start": null,
       "trim_end": null
     },
-    "video-21": {
+    "video-22": {
       "imported_at": "2026-08-25T08:11:10Z",
       "filename": "sl_pg015_sec001.mp4",
       "section_id": "pg015_sec001",
@@ -316,7 +331,7 @@
       "trim_start": null,
       "trim_end": null
     },
-    "video-22": {
+    "video-23": {
       "imported_at": "2026-08-25T08:11:10Z",
       "filename": "sl_pg016_sec001.mp4",
       "section_id": "pg016_sec001",
@@ -331,7 +346,7 @@
       "trim_start": null,
       "trim_end": null
     },
-    "video-23": {
+    "video-24": {
       "imported_at": "2026-08-25T08:11:10Z",
       "filename": "sl_pg017_sec001.mp4",
       "section_id": "pg017_sec001",
@@ -346,7 +361,7 @@
       "trim_start": null,
       "trim_end": null
     },
-    "video-24": {
+    "video-25": {
       "imported_at": "2026-08-25T08:11:10Z",
       "filename": "sl_pg018_sec001.mp4",
       "section_id": "pg018_sec001",
@@ -361,7 +376,7 @@
       "trim_start": null,
       "trim_end": null
     },
-    "video-25": {
+    "video-26": {
       "imported_at": "2026-08-25T08:11:10Z",
       "filename": "sl_pg019_sec001.mp4",
       "section_id": "pg019_sec001",
@@ -376,7 +391,7 @@
       "trim_start": null,
       "trim_end": null
     },
-    "video-26": {
+    "video-27": {
       "imported_at": "2026-08-25T08:11:10Z",
       "filename": "sl_pg019_sec002.mp4",
       "section_id": "pg019_sec002",
@@ -391,7 +406,7 @@
       "trim_start": null,
       "trim_end": null
     },
-    "video-27": {
+    "video-28": {
       "imported_at": "2026-08-25T08:11:10Z",
       "filename": "sl_pg020_sec001.mp4",
       "section_id": "pg020_sec001",
@@ -406,7 +421,7 @@
       "trim_start": null,
       "trim_end": null
     },
-    "video-28": {
+    "video-29": {
       "imported_at": "2026-08-25T08:11:10Z",
       "filename": "sl_pg021_sec001.mp4",
       "section_id": "pg021_sec001",
@@ -421,7 +436,7 @@
       "trim_start": null,
       "trim_end": null
     },
-    "video-29": {
+    "video-30": {
       "imported_at": "2026-08-25T08:11:10Z",
       "filename": "sl_pg021_sec002.mp4",
       "section_id": "pg021_sec002",
@@ -436,7 +451,7 @@
       "trim_start": null,
       "trim_end": null
     },
-    "video-30": {
+    "video-31": {
       "imported_at": "2026-08-25T08:11:10Z",
       "filename": "sl_pg022_sec001.mp4",
       "section_id": "pg022_sec001",
@@ -451,7 +466,7 @@
       "trim_start": null,
       "trim_end": null
     },
-    "video-31": {
+    "video-32": {
       "imported_at": "2026-08-25T08:11:10Z",
       "filename": "sl_pg023_sec001.mp4",
       "section_id": "pg023_sec001",
@@ -466,7 +481,7 @@
       "trim_start": null,
       "trim_end": null
     },
-    "video-32": {
+    "video-33": {
       "imported_at": "2026-08-25T08:11:10Z",
       "filename": "sl_pg024_sec001.mp4",
       "section_id": "pg024_sec001",
@@ -481,7 +496,7 @@
       "trim_start": null,
       "trim_end": null
     },
-    "video-33": {
+    "video-34": {
       "imported_at": "2026-08-25T08:11:10Z",
       "filename": "sl_pg024_sec002.mp4",
       "section_id": "pg024_sec002",
@@ -496,7 +511,7 @@
       "trim_start": null,
       "trim_end": null
     },
-    "video-34": {
+    "video-35": {
       "imported_at": "2026-08-25T08:11:10Z",
       "filename": "sl_pg025_sec001.mp4",
       "section_id": "pg025_sec001",
@@ -511,7 +526,7 @@
       "trim_start": null,
       "trim_end": null
     },
-    "video-35": {
+    "video-36": {
       "imported_at": "2026-08-25T08:11:10Z",
       "filename": "sl_pg026_sec001.mp4",
       "section_id": "pg026_sec001",
@@ -526,7 +541,7 @@
       "trim_start": null,
       "trim_end": null
     },
-    "video-36": {
+    "video-37": {
       "imported_at": "2026-08-25T08:11:10Z",
       "filename": "sl_pg027_sec001.mp4",
       "section_id": "pg027_sec001",
@@ -541,7 +556,7 @@
       "trim_start": null,
       "trim_end": null
     },
-    "video-37": {
+    "video-38": {
       "imported_at": "2026-08-25T08:11:10Z",
       "filename": "sl_pg028_sec001.mp4",
       "section_id": "pg028_sec001",
@@ -556,7 +571,7 @@
       "trim_start": null,
       "trim_end": null
     },
-    "video-38": {
+    "video-39": {
       "imported_at": "2026-08-25T08:11:10Z",
       "filename": "sl_pg029_sec001.mp4",
       "section_id": "pg029_sec001",
@@ -571,7 +586,7 @@
       "trim_start": null,
       "trim_end": null
     },
-    "video-39": {
+    "video-40": {
       "imported_at": "2026-08-25T08:11:10Z",
       "filename": "sl_pg030_sec001.mp4",
       "section_id": "pg030_sec001",
@@ -586,7 +601,7 @@
       "trim_start": null,
       "trim_end": null
     },
-    "video-40": {
+    "video-41": {
       "imported_at": "2026-08-25T08:11:10Z",
       "filename": "sl_pg031_sec001.mp4",
       "section_id": "pg031_sec001",
@@ -601,7 +616,7 @@
       "trim_start": null,
       "trim_end": null
     },
-    "video-41": {
+    "video-42": {
       "imported_at": "2026-08-25T08:11:10Z",
       "filename": "sl_pg032_sec001.mp4",
       "section_id": "pg032_sec001",
@@ -616,7 +631,7 @@
       "trim_start": null,
       "trim_end": null
     },
-    "video-42": {
+    "video-43": {
       "imported_at": "2026-08-25T08:11:10Z",
       "filename": "sl_pg032_sec002.mp4",
       "section_id": "pg032_sec002",
@@ -631,7 +646,7 @@
       "trim_start": null,
       "trim_end": null
     },
-    "video-43": {
+    "video-44": {
       "imported_at": "2026-08-25T08:11:10Z",
       "filename": "sl_pg033_sec002.mp4",
       "section_id": "pg033_sec002",
@@ -646,7 +661,7 @@
       "trim_start": null,
       "trim_end": null
     },
-    "video-44": {
+    "video-45": {
       "imported_at": "2026-08-25T08:11:10Z",
       "filename": "sl_pg034_sec001.mp4",
       "section_id": "pg034_sec001",
@@ -661,7 +676,7 @@
       "trim_start": null,
       "trim_end": null
     },
-    "video-45": {
+    "video-46": {
       "imported_at": "2026-08-25T08:11:10Z",
       "filename": "sl_pg035_sec001.mp4",
       "section_id": "pg035_sec001",
@@ -676,7 +691,7 @@
       "trim_start": null,
       "trim_end": null
     },
-    "video-46": {
+    "video-47": {
       "imported_at": "2026-08-25T08:11:10Z",
       "filename": "sl_pg035_sec002.mp4",
       "section_id": "pg035_sec002",
@@ -691,7 +706,7 @@
       "trim_start": null,
       "trim_end": null
     },
-    "video-47": {
+    "video-48": {
       "imported_at": "2026-08-25T08:11:10Z",
       "filename": "sl_pg036_sec001.mp4",
       "section_id": "pg036_sec001",
@@ -706,7 +721,7 @@
       "trim_start": null,
       "trim_end": null
     },
-    "video-48": {
+    "video-49": {
       "imported_at": "2026-08-25T08:11:10Z",
       "filename": "sl_pg037_sec001.mp4",
       "section_id": "pg037_sec001",
@@ -721,7 +736,7 @@
       "trim_start": null,
       "trim_end": null
     },
-    "video-49": {
+    "video-50": {
       "imported_at": "2026-08-25T08:11:10Z",
       "filename": "sl_pg038_sec001.mp4",
       "section_id": "pg038_sec001",
@@ -736,7 +751,7 @@
       "trim_start": null,
       "trim_end": null
     },
-    "video-50": {
+    "video-51": {
       "imported_at": "2026-08-25T08:11:10Z",
       "filename": "sl_pg039_sec001.mp4",
       "section_id": "pg039_sec001",
@@ -751,7 +766,7 @@
       "trim_start": null,
       "trim_end": null
     },
-    "video-51": {
+    "video-52": {
       "imported_at": "2026-08-25T08:11:10Z",
       "filename": "sl_pg039_sec002.mp4",
       "section_id": "pg039_sec002",
@@ -766,7 +781,7 @@
       "trim_start": null,
       "trim_end": null
     },
-    "video-52": {
+    "video-53": {
       "imported_at": "2026-08-25T08:11:10Z",
       "filename": "sl_pg039_sec003.mp4",
       "section_id": "pg039_sec003",
@@ -781,7 +796,7 @@
       "trim_start": null,
       "trim_end": null
     },
-    "video-53": {
+    "video-54": {
       "imported_at": "2026-08-25T08:11:10Z",
       "filename": "sl_pg040_sec001.mp4",
       "section_id": "pg040_sec001",
@@ -791,6 +806,21 @@
       ],
       "source_name": "Page_53.mp4",
       "source_size": 1923879,
+      "preset": "copy",
+      "audio_mode": "keep",
+      "trim_start": null,
+      "trim_end": null
+    },
+    "video-55": {
+      "imported_at": "2026-09-18T08:20:42Z",
+      "filename": "sl_pg041_sec001.mp4",
+      "section_id": "pg041_sec001",
+      "languages": [
+        "sw",
+        "sw-TZ"
+      ],
+      "source_name": "BACK.mp4",
+      "source_size": 595161,
       "preset": "copy",
       "audio_mode": "keep",
       "trim_start": null,

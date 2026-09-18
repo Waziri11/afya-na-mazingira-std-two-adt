@@ -1,7 +1,11 @@
 [
   {
+    "section_id": "pg000_sec001",
+    "href": "index.html"
+  },
+  {
     "section_id": "pg001_sec001",
-    "href": "index.html",
+    "href": "pg001_sec001.html",
     "page_number": 1
   },
   {
@@ -259,5 +263,9 @@
     "section_id": "pg040_sec001",
     "href": "pg040_sec001.html",
     "page_number": 34
+  },
+  {
+    "section_id": "pg041_sec001",
+    "href": "pg041_sec001.html"
   }
 ]

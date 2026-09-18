@@ -1,0 +1,5 @@
+/_site/
+/tmp/
+/temp/
+__pycache__/
+*.py[cod]

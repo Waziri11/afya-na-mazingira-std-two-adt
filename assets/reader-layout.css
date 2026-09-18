@@ -1,0 +1,10 @@
+/* Match Writing Standard 1's spacing around the shared mobile reader dock. */
+@media (max-width: 767.98px) {
+  main {
+    padding-bottom: calc(var(--dock-height, 4rem) + 1rem + env(safe-area-inset-bottom));
+  }
+
+  body:has(#nav-container [class~="bottom-18"]) main {
+    padding-bottom: calc(var(--dock-height, 4rem) + 7rem + env(safe-area-inset-bottom));
+  }
+}
